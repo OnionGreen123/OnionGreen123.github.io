@@ -6,8 +6,26 @@
   "github": "https://github.com/OnionGreen123",
   "linkedin": "https://www.linkedin.com/in/shaoyang-zhang-82861a33b",
   "url": "https://oniongreen123.github.io",
-  "updated": "2026-10-29",
+  "updated": "2026-12-02",
   "publications": [
+    {
+      "id": "spica",
+      "year": "2026",
+      "short": "SPiCA",
+      "category": "World-model safety",
+      "title": "Behavioral Hijacking of World Models",
+      "authors": "Shaoyang Zhang, Haoran Dai, Zhixin Liu, Boming Zhang, Binghui Wang, Nuno Vasconcelos, Haozheng Luo, Xingyi Yang, and Yijiang Li",
+      "venue": "arXiv preprint",
+      "extra": "2 December 2026 · SPiCA & BHBench",
+      "summary": "SPiCA redirects a frozen world model toward an attacker-specified behavior by perturbing only its initial observation. On BHBench, targeted video success reaches 76.9% for ViDAR and 89.7% for ForgeWM; ViDAR simulator execution reaches 71.8%.",
+      "contribution": "First author and co-corresponding author. I led the research and contributed to its implementation and evaluation.",
+      "links": {
+        "Research page": "/research/world-model-reliability/",
+        "Full paper (PDF)": "/assets/papers/behavioral-hijacking-world-models.pdf",
+        "arXiv": "https://arxiv.org/abs/2612.04135"
+      },
+      "bibtex": "@misc{zhang2026behavioralhijacking,\n  title={Behavioral Hijacking of World Models},\n  author={Zhang, Shaoyang and Dai, Haoran and Liu, Zhixin and Zhang, Boming and Wang, Binghui and Vasconcelos, Nuno and Luo, Haozheng and Yang, Xingyi and Li, Yijiang},\n  year={2026},\n  eprint={2612.04135},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arXiv.2612.04135},\n  url={https://arxiv.org/abs/2612.04135}\n}"
+    },
     {
       "id": "oasis",
       "year": "2026",

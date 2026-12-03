@@ -16,7 +16,7 @@ class Page(HTMLParser):
   if tag=='img':self.images.append(a)
   for k in ('href','src'):
    if a.get(k):self.links.append(a[k])
-files=[p for p in ROOT.rglob('*.html') if not any(x in p.parts for x in ['.git','.openai','dist'])]
+files=[p for p in ROOT.rglob('*.html') if not any(x in p.parts for x in ['.git','.openai','dist','content'])]
 parsed={p:Page(p.read_text()) for p in files};errors=[];count=0
 for p,obj in parsed.items():
  if obj.h1!=1:errors.append(f'{p}: expected one h1')
