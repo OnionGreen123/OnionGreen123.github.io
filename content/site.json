@@ -20,7 +20,10 @@
       "summary": "SPiCA redirects a frozen world model toward an attacker-specified behavior by perturbing only its initial observation. On BHBench, targeted video success reaches 76.9% for ViDAR and 89.7% for ForgeWM; ViDAR simulator execution reaches 71.8%.",
       "contribution": "First author and co-corresponding author. I led the research and contributed to its implementation and evaluation.",
       "links": {
-        "Paper": "https://arxiv.org/abs/2612.04135"
+        "Paper": "https://arxiv.org/abs/2612.04135",
+        "Project": "https://oniongreen123.github.io/SPiCA-project-page/",
+        "Code": "https://github.com/OnionGreen123/SPiCA-prerelease",
+        "Hugging Face": "https://huggingface.co/datasets/SPiCA-Project/SPiCA-benchmark"
       },
       "bibtex": "@misc{zhang2026behavioralhijacking,\n  title={Behavioral Hijacking of World Models},\n  author={Zhang, Shaoyang and Dai, Haoran and Liu, Zhixin and Zhang, Boming and Wang, Binghui and Vasconcelos, Nuno and Luo, Haozheng and Yang, Xingyi and Li, Yijiang},\n  year={2026},\n  eprint={2612.04135},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arXiv.2612.04135},\n  url={https://arxiv.org/abs/2612.04135}\n}"
     },
